@@ -1,0 +1,14 @@
+=== Binary Search Results ===
+Sorted File    : dsa_project/04_Merge_Sort/sorted_location_merge.csv
+Search Column  : Population Density (people/km²)
+Total Records  : 65450
+
+Target: 50       | FOUND     | Index: 6      | Range: [0..6] | Matches: 7     | Time: 7.962 us | Sample: 417,76.638116837079,149.96808128326518,River,3375.3420961580305,50,-5.410061779204796,27.86085349900065,80.60938978517308,Bridge,497,615,None,Cross-Site Scripting (Xss),Smart City,Environmental Sensor
+Target: 2500     | FOUND     | Index: 16265  | Range: [16264..16276] | Matches: 13    | Time: 2.383 us | Sample: 7517,-80.3600090509144,-125.25778968543864,Road,895.2748418220119,2500,-0.5009845571106126,70.91069924838797,176.60246204977378,Sewage System,433,932,Bus Stop,Spyware,Smart City,Environmental Sensor
+Target: 5017     | FOUND     | Index: 32604  | Range: [32604..32609] | Matches: 6     | Time: 2.162 us | Sample: 35957,5.79909018866941,-151.5666165496026,Gas Station,4472.328125504147,5017,45.52878851138627,47.813055855386686,153.02945065582549,Bridge,493,3611,None,Session Hijacking,Smart City,Smart Street Light
+Target: 9999     | FOUND     | Index: 65442  | Range: [65442..65449] | Matches: 8     | Time: 1.930 us | Sample: 1020,-11.624209163879428,166.7030013667387,Hospital,334.0545396690836,9999,-3.9620505674557975,85.68972343663616,34.0928342831351,Dam,368,3244,Bus Stop,Man-In-The-Middle,Smart Home,Security Camera
+Target: 12500    | NOT FOUND | Matches: 0     | Time: 0.801 us
+
+File Read Time                 : 193.312 ms
+Binary Search Time (all 5)    : 0.1025 ms (102.49 us)
+Total Time (incl. file read)   : 193.453 ms (0.193 s)

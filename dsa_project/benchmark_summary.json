@@ -1,0 +1,249 @@
+{
+  "dataset": {
+    "name": "Location Intelligence Cybersecurity 2025",
+    "fileName": "Location_Intelligence_Cybersecurity_2025.csv",
+    "source": "Kaggle / Uploaded Dataset",
+    "rows": 65450,
+    "totalLines": 65451,
+    "columns": 16,
+    "columnNames": [
+      "ID",
+      "Latitude",
+      "Longitude",
+      "Location Type",
+      "Elevation (m)",
+      "Population Density (people/km²)",
+      "Temperature (°C)",
+      "Humidity (%)",
+      "Rainfall (mm)",
+      "Infrastructure Type",
+      "Air Quality Index (AQI)",
+      "Traffic Flow (vehicles/hour)",
+      "Public Transport Station",
+      "Cyber Attack Type",
+      "IoT Device Category",
+      "IoT Device Type"
+    ],
+    "targetColumn": "Population Density (people/km²)",
+    "minValue": 50,
+    "maxValue": 9999,
+    "meanValue": 5017,
+    "uniqueValues": 9934,
+    "runtime": "Node.js v22.23.5 (Java 17 source included)"
+  },
+  "sorting": [
+    {
+      "id": "05_Quick_Sort",
+      "name": "Quick Sort",
+      "variant": "Hoare Partition + Median-of-3",
+      "avgComplexity": "O(n log n)",
+      "worstComplexity": "O(n^2)",
+      "spaceComplexity": "O(log n)",
+      "stable": false,
+      "javaFile": "QuickSort.java",
+      "sortedFile": "sorted_location_quick.csv",
+      "timingFile": "timing.txt",
+      "readMs": 233.752,
+      "sortMs": 11.084,
+      "writeMs": 103.064,
+      "totalMs": 356.069,
+      "rank": 1
+    },
+    {
+      "id": "06_Heap_Sort",
+      "name": "Heap Sort",
+      "variant": "Iterative Max-Heapify",
+      "avgComplexity": "O(n log n)",
+      "worstComplexity": "O(n log n)",
+      "spaceComplexity": "O(1)",
+      "stable": false,
+      "javaFile": "HeapSort.java",
+      "sortedFile": "sorted_location_heap.csv",
+      "timingFile": "timing.txt",
+      "readMs": 264.856,
+      "sortMs": 14.411,
+      "writeMs": 102.652,
+      "totalMs": 383.712,
+      "rank": 2
+    },
+    {
+      "id": "04_Merge_Sort",
+      "name": "Merge Sort",
+      "variant": "Top-Down Divide & Conquer",
+      "avgComplexity": "O(n log n)",
+      "worstComplexity": "O(n log n)",
+      "spaceComplexity": "O(n)",
+      "stable": true,
+      "javaFile": "MergeSort.java",
+      "sortedFile": "sorted_location_merge.csv",
+      "timingFile": "timing.txt",
+      "readMs": 195.192,
+      "sortMs": 20.326,
+      "writeMs": 104.345,
+      "totalMs": 321.515,
+      "rank": 3
+    },
+    {
+      "id": "02_Selection_Sort",
+      "name": "Selection Sort",
+      "variant": "Minimum-Selection In-Place",
+      "avgComplexity": "O(n^2)",
+      "worstComplexity": "O(n^2)",
+      "spaceComplexity": "O(1)",
+      "stable": false,
+      "javaFile": "SelectionSort.java",
+      "sortedFile": "sorted_location_selection.csv",
+      "timingFile": "timing.txt",
+      "readMs": 153.525,
+      "sortMs": 2528.388,
+      "writeMs": 109.446,
+      "totalMs": 2792.956,
+      "rank": 4
+    },
+    {
+      "id": "03_Insertion_Sort",
+      "name": "Insertion Sort",
+      "variant": "Linear Shift Insertion",
+      "avgComplexity": "O(n^2)",
+      "worstComplexity": "O(n^2)",
+      "spaceComplexity": "O(1)",
+      "stable": true,
+      "javaFile": "InsertionSort.java",
+      "sortedFile": "sorted_location_insertion.csv",
+      "timingFile": "timing.txt",
+      "readMs": 151.476,
+      "sortMs": 2663.872,
+      "writeMs": 112.36,
+      "totalMs": 2929.337,
+      "rank": 5
+    },
+    {
+      "id": "01_Bubble_Sort",
+      "name": "Bubble Sort",
+      "variant": "Adjacent Swap + Early Exit",
+      "avgComplexity": "O(n^2)",
+      "worstComplexity": "O(n^2)",
+      "spaceComplexity": "O(1)",
+      "stable": true,
+      "javaFile": "BubbleSort.java",
+      "sortedFile": "sorted_location_bubble.csv",
+      "timingFile": "timing.txt",
+      "readMs": 185.432,
+      "sortMs": 11011.574,
+      "writeMs": 106.627,
+      "totalMs": 11305.189,
+      "rank": 6
+    }
+  ],
+  "searching": {
+    "binarySearch": {
+      "id": "07_Binary_Search",
+      "name": "Binary Search",
+      "javaFile": "BinarySearch.java",
+      "resultsFile": "search_results.txt",
+      "sourceFile": "04_Merge_Sort/sorted_location_merge.csv",
+      "readMs": 193.312,
+      "searchMs": 0.1025,
+      "searchUs": 102.49,
+      "totalMs": 193.453,
+      "queries": [
+        {
+          "target": 50,
+          "found": true,
+          "index": 6,
+          "range": "0..6",
+          "matches": 7,
+          "timeUs": 7.962,
+          "sample": "417,76.638116837079,149.96808128326518,River,3375.3420961580305,50,-5.410061779204796,27.86085349900065,80.60938978517308,Bridge,497,615,None,Cross-Site Scripting (Xss),Smart City,Environmental Sensor"
+        },
+        {
+          "target": 2500,
+          "found": true,
+          "index": 16265,
+          "range": "16264..16276",
+          "matches": 13,
+          "timeUs": 2.383,
+          "sample": "7517,-80.3600090509144,-125.25778968543864,Road,895.2748418220119,2500,-0.5009845571106126,70.91069924838797,176.60246204977378,Sewage System,433,932,Bus Stop,Spyware,Smart City,Environmental Sensor"
+        },
+        {
+          "target": 5017,
+          "found": true,
+          "index": 32604,
+          "range": "32604..32609",
+          "matches": 6,
+          "timeUs": 2.162,
+          "sample": "35957,5.79909018866941,-151.5666165496026,Gas Station,4472.328125504147,5017,45.52878851138627,47.813055855386686,153.02945065582549,Bridge,493,3611,None,Session Hijacking,Smart City,Smart Street Light"
+        },
+        {
+          "target": 9999,
+          "found": true,
+          "index": 65442,
+          "range": "65442..65449",
+          "matches": 8,
+          "timeUs": 1.93,
+          "sample": "1020,-11.624209163879428,166.7030013667387,Hospital,334.0545396690836,9999,-3.9620505674557975,85.68972343663616,34.0928342831351,Dam,368,3244,Bus Stop,Man-In-The-Middle,Smart Home,Security Camera"
+        },
+        {
+          "target": 12500,
+          "found": false,
+          "index": -1,
+          "range": null,
+          "matches": 0,
+          "timeUs": 0.801,
+          "sample": null
+        }
+      ]
+    },
+    "bstSearch": {
+      "id": "08_BST_Search",
+      "name": "Binary Search Tree (BST) Search",
+      "javaFile": "BSTSearch.java",
+      "resultsFile": "bst_results.txt",
+      "sourceFile": "dataset/Location_Intelligence_Cybersecurity_2025.csv",
+      "uniqueNodes": 9934,
+      "treeHeight": 30,
+      "readMs": 202.001,
+      "buildMs": 12.076,
+      "searchMs": 0.082,
+      "searchUs": 81.96,
+      "totalMs": 215.262,
+      "queries": [
+        {
+          "target": 50,
+          "found": true,
+          "matches": 7,
+          "timeUs": 2.305,
+          "sample": "417,76.638116837079,149.96808128326518,River,3375.3420961580305,50,-5.410061779204796,27.86085349900065,80.60938978517308,Bridge,497,615,None,Cross-Site Scripting (Xss),Smart City,Environmental Sensor"
+        },
+        {
+          "target": 2500,
+          "found": true,
+          "matches": 13,
+          "timeUs": 1.391,
+          "sample": "7517,-80.3600090509144,-125.25778968543864,Road,895.2748418220119,2500,-0.5009845571106126,70.91069924838797,176.60246204977378,Sewage System,433,932,Bus Stop,Spyware,Smart City,Environmental Sensor"
+        },
+        {
+          "target": 5017,
+          "found": true,
+          "matches": 6,
+          "timeUs": 0.968,
+          "sample": "35957,5.79909018866941,-151.5666165496026,Gas Station,4472.328125504147,5017,45.52878851138627,47.813055855386686,153.02945065582549,Bridge,493,3611,None,Session Hijacking,Smart City,Smart Street Light"
+        },
+        {
+          "target": 9999,
+          "found": true,
+          "matches": 8,
+          "timeUs": 0.71,
+          "sample": "1020,-11.624209163879428,166.7030013667387,Hospital,334.0545396690836,9999,-3.9620505674557975,85.68972343663616,34.0928342831351,Dam,368,3244,Bus Stop,Man-In-The-Middle,Smart Home,Security Camera"
+        },
+        {
+          "target": 12500,
+          "found": false,
+          "matches": 0,
+          "timeUs": 0.399,
+          "sample": null
+        }
+      ]
+    }
+  }
+}

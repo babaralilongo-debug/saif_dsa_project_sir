@@ -1,0 +1,11 @@
+=== Bubble Sort Results ===
+Input File     : dsa_project/dataset/Location_Intelligence_Cybersecurity_2025.csv
+Output File    : dsa_project/01_Bubble_Sort/sorted_location_bubble.csv
+Sort Column    : Population Density (people/km²)
+Records Sorted : 65450
+Min Density    : 50
+Max Density    : 9999
+Read Time      : 185.432 ms
+Sort Time      : 11011.574 ms (11.012 s)
+Write Time     : 106.627 ms
+Total Time     : 11305.189 ms (11.305 s)

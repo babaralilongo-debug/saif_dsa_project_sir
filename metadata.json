@@ -1,0 +1,6 @@
+{
+  "name": "Salary Benchmark & DSA Explorer",
+  "description": "Data Structures benchmark suite executing Bubble, Selection, Insertion, Merge, Quick, Heap Sort, Binary Search, and BST Search in Java across 151,445 salary records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

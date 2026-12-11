@@ -1,0 +1,11 @@
+=== Selection Sort Results ===
+Input File     : dsa_project/dataset/Location_Intelligence_Cybersecurity_2025.csv
+Output File    : dsa_project/02_Selection_Sort/sorted_location_selection.csv
+Sort Column    : Population Density (people/km²)
+Records Sorted : 65450
+Min Density    : 50
+Max Density    : 9999
+Read Time      : 153.525 ms
+Sort Time      : 2528.388 ms (2.528 s)
+Write Time     : 109.446 ms
+Total Time     : 2792.956 ms (2.793 s)

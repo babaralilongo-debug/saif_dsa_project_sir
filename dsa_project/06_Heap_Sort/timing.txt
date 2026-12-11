@@ -1,0 +1,11 @@
+=== Heap Sort Results ===
+Input File     : dsa_project/dataset/Location_Intelligence_Cybersecurity_2025.csv
+Output File    : dsa_project/06_Heap_Sort/sorted_location_heap.csv
+Sort Column    : Population Density (people/km²)
+Records Sorted : 65450
+Min Density    : 50
+Max Density    : 9999
+Read Time      : 264.856 ms
+Sort Time      : 14.411 ms (0.014 s)
+Write Time     : 102.652 ms
+Total Time     : 383.712 ms (0.384 s)

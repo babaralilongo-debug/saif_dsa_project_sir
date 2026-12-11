@@ -1,0 +1,11 @@
+=== Merge Sort Results ===
+Input File     : dsa_project/dataset/Location_Intelligence_Cybersecurity_2025.csv
+Output File    : dsa_project/04_Merge_Sort/sorted_location_merge.csv
+Sort Column    : Population Density (people/km²)
+Records Sorted : 65450
+Min Density    : 50
+Max Density    : 9999
+Read Time      : 195.192 ms
+Sort Time      : 20.326 ms (0.020 s)
+Write Time     : 104.345 ms
+Total Time     : 321.515 ms (0.322 s)
